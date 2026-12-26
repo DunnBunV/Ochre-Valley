@@ -527,6 +527,8 @@
 #define TRAIT_FEYCURSED "Fey-Cursed Lux"
 /// OV Add Start - Trait given only temporarily to prevent being able to Z fall (at all)
 #define TRAIT_PREVENT_Z_FALL "Prevent Z fall" // DO NOT GIVE THIS UNDER NORMAL CIRCUMSTANCES
+#define TRAIT_HIGH_STANDARDS "High Standards"
+#define TRAIT_VERYHIGH_STANDARDS "Very High Standards"
 //OV File End
 
 // If you want description to show up you gotta have the trait name defined BEFORE this lol
@@ -868,7 +870,9 @@ GLOBAL_LIST_INIT(roguetraits, list(
 	TRAIT_CAUSTIC = span_info("Touching me is... less than advisable."),
 	//OV Add Start
 	TRAIT_LYFE_DRINK = span_bloody("I hunger for fresh lyfe's blood."),
-	TRAIT_FEYCURSED = span_info("I was born, or rescued from certain death, under strange circumstances, unaided by the divine.")
+	TRAIT_FEYCURSED = span_info("I was born, or rescued from certain death, under strange circumstances, unaided by the divine."),
+	TRAIT_HIGH_STANDARDS = span_warning("I hate blood staying on my equipment, and I can only bear to have proper goods for gear replacements, none of this scavenging nonsense."),
+	TRAIT_VERYHIGH_STANDARDS = span_warning("I hate blood staying on my equipment, and I can only bear to replace my gear with fine quality gear only smiths can provide.")
 	//OV Add End
 ))
 
